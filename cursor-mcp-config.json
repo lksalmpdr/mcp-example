@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "rest-api-tools": {
+      "command": "node",
+      "args": ["mcp.js"],
+      "cwd": "/Users/lukas/Documents/j4f/mcp-example"
+    }
+  }
+}
+
+
+

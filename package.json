@@ -1,0 +1,36 @@
+{
+  "name": "mcp-example",
+  "version": "1.0.0",
+  "description": "Teste de uso de um MCP Server ",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "mcp": "node mcp.js",
+    "server": "node index.js",
+    "dev": "concurrently \"json-server --watch db.json --port 3000\" \"nodemon index.js\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "*",
+    "express": "*",
+    "cors": "*",
+    "@types/express": "*",
+    "@types/node": "*",
+    "zod": "*",
+    "axios": "*",
+    "@modelcontextprotocol/sdk": "*"
+  },
+  "devDependencies": {
+    "json-server": "*",
+    "concurrently": "*",
+    "dotenv": "*",
+    "nodemon": "*",
+    "eslint": "*",
+    "eslint-config-prettier": "*",
+    "eslint-plugin-prettier": "*",
+    "prettier": "*"
+  }
+}
